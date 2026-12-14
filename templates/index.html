@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Garden - Quản lý vườn rau</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- TIÊU ĐỀ -->
+
+    <div class="header">
+        <h1>🌱 SMART GARDEN</h1>
+        <p>Hệ thống giám sát và điều khiển tưới cây thông minh</p>
+    </div>
+
+
+    <!-- THỐNG KÊ -->
+
+    <div class="thong-ke">
+
+        <div class="the-thong-ke">
+            <p>Tổng số cây trồng</p>
+            <h2 id="tongSoCay">0</h2>
+        </div>
+
+        <div class="the-thong-ke">
+            <p>Máy bơm đang bật</p>
+            <h2 id="soBomBat">0</h2>
+        </div>
+
+        <div class="the-thong-ke">
+            <p>Số cây đang ở chế độ AUTO</p>
+            <h2 id="soCayAuto">0</h2>
+        </div>
+
+    </div>
+
+
+    <!-- THÊM CÂY -->
+
+    <div class="khung">
+
+        <h2 class="tieu-de-khung">Thêm cây trồng mới</h2>
+
+        <form id="formThemCay" class="form-them">
+
+            <div class="nhom-input">
+                <label for="tenCay">Tên cây</label>
+                <input
+                    type="text"
+                    id="tenCay"
+                    placeholder="Ví dụ: Cây xoài"
+                    required
+                >
+            </div>
+
+            <div class="nhom-input">
+                <label for="viTri">Vị trí</label>
+                <input
+                    type="text"
+                    id="viTri"
+                    placeholder="Ví dụ: Vườn 1"
+                    required
+                >
+            </div>
+
+            <div class="nhom-input">
+                <label for="nguongAm">Ngưỡng độ ẩm (%)</label>
+                <input
+                    type="number"
+                    id="nguongAm"
+                    min="0"
+                    max="100"
+                    value="40"
+                    required
+                >
+            </div>
+
+            <div class="nhom-input">
+                <label for="cheDo">Chế độ</label>
+                <select id="cheDo">
+                    <option value="AUTO">Tự động (AUTO)</option>
+                    <option value="MANUAL">Thủ công (MANUAL)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="nut-them">
+                + Thêm cây
+            </button>
+
+        </form>
+
+        <p id="thongBao"></p>
+
+    </div>
+
+
+    <!-- BẢNG QUẢN LÝ CÂY -->
+
+    <div class="khung">
+
+        <div class="thanh-cong-cu">
+
+            <div>
+                <h2 class="tieu-de-khung">Danh sách cây trồng</h2>
+                <p>Dữ liệu được cập nhật tự động mỗi 2 giây</p>
+            </div>
+
+            <button type="button" class="nut-tai-lai" id="nutTaiLai">
+                ↻ Tải lại
+            </button>
+
+        </div>
+
+
+        <div class="khung-bang">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Tên cây</th>
+                        <th>Vị trí</th>
+                        <th>Độ ẩm</th>
+                        <th>Ngưỡng ẩm</th>
+                        <th>Chế độ</th>
+                        <th>Máy bơm</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+
+                <tbody id="danhSachCay">
+
+                    <tr>
+                        <td colspan="8" class="trang-thai-trong">
+                            Đang tải dữ liệu...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="ghi-chu">
+            Lưu ý: Chế độ AUTO tự điều khiển máy bơm theo độ ẩm.
+            Chế độ THỦ CÔNG cho phép người dùng bật hoặc tắt máy bơm.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

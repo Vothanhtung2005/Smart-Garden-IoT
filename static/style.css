@@ -1,0 +1,316 @@
+  * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #333;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        /* PHẦN ĐẦU TRANG */
+
+        .header {
+            background: white;
+            padding: 25px;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            margin-bottom: 22px;
+        }
+
+        .header h1 {
+            color: #237a43;
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* THỐNG KÊ */
+
+        .thong-ke {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 22px;
+        }
+
+        .the-thong-ke {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 22px;
+        }
+
+        .the-thong-ke p {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .the-thong-ke h2 {
+            font-size: 30px;
+            color: #237a43;
+        }
+
+        /* KHUNG NỘI DUNG */
+
+        .khung {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 23px;
+            margin-bottom: 22px;
+        }
+
+        .tieu-de-khung {
+            font-size: 19px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        /* FORM THÊM CÂY */
+
+        .form-them {
+            display: grid;
+            grid-template-columns: 1.3fr 1.3fr 1fr 1fr auto;
+            gap: 12px;
+            align-items: end;
+        }
+
+        .nhom-input label {
+            display: block;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .nhom-input input,
+        .nhom-input select {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #d5d9df;
+            border-radius: 6px;
+            outline: none;
+            background: white;
+            font-size: 14px;
+        }
+
+        .nhom-input input:focus,
+        .nhom-input select:focus {
+            border-color: #36965a;
+        }
+
+        /* NÚT */
+
+        button {
+            border: none;
+            border-radius: 5px;
+            padding: 10px 13px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        .nut-them {
+            background: #25864b;
+            color: white;
+            height: 40px;
+            white-space: nowrap;
+        }
+
+        .nut-tai-lai {
+            background: #e9edf2;
+            color: #333;
+        }
+
+        .nut-sua {
+            background: #e7f0ff;
+            color: #2563a6;
+            margin-right: 4px;
+        }
+
+        .nut-xoa {
+            background: #fdeaea;
+            color: #d32f2f;
+        }
+
+        .nut-che-do {
+            background: #edf0f3;
+            color: #333;
+        }
+
+        .nut-bom {
+            background: #25864b;
+            color: white;
+        }
+
+        .nut-tat {
+            background: #dc4545;
+            color: white;
+        }
+
+        /* THÔNG BÁO */
+
+        #thongBao {
+            margin-top: 15px;
+            font-size: 14px;
+            min-height: 18px;
+        }
+
+        /* BẢNG CÂY */
+
+        .thanh-cong-cu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 17px;
+        }
+
+        .thanh-cong-cu p {
+            color: #777;
+            font-size: 13px;
+        }
+
+        .khung-bang {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            min-width: 950px;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background: #f1f5f2;
+        }
+
+        th {
+            text-align: left;
+            padding: 15px 12px;
+            font-size: 13px;
+            color: #444;
+            white-space: nowrap;
+            border-bottom: 1px solid #ddd;
+        }
+
+        td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #eee;
+            font-size: 13px;
+            vertical-align: middle;
+        }
+
+        tbody tr:hover {
+            background: #fafcfb;
+        }
+
+        .ten-cay {
+            font-weight: bold;
+            color: #287b47;
+            font-size: 14px;
+        }
+
+        .do-am {
+            font-weight: bold;
+        }
+
+        /* NHÃN TRẠNG THÁI */
+
+        .nhan {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .nhan-auto {
+            color: #237a43;
+            background: #e3f5e9;
+        }
+
+        .nhan-manual {
+            color: #9a6700;
+            background: #fff3d6;
+        }
+
+        .nhan-bat {
+            color: #237a43;
+            background: #e3f5e9;
+        }
+
+        .nhan-tat {
+            color: #777;
+            background: #eceff2;
+        }
+
+        .trang-thai-trong {
+            text-align: center;
+            color: #888;
+            padding: 30px;
+        }
+
+        .ghi-chu {
+            color: #888;
+            font-size: 12px;
+            margin-top: 14px;
+        }
+
+        /* ĐIỆN THOẠI */
+
+        @media (max-width: 900px) {
+            .form-them {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nut-them {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            .thong-ke {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .the-thong-ke {
+                padding: 16px;
+            }
+
+            .form-them {
+                grid-template-columns: 1fr;
+            }
+
+            .khung {
+                padding: 15px;
+            }
+        }
