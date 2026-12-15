@@ -7,6 +7,7 @@ create table if not exists public.plants (
     mode text not null default 'AUTO',
     pump_on boolean not null default false,
     created_at timestamp with time zone default now()
+    moisture INTEGER NOT NULL DEFAULT 0,
 );
 
 -- Bật Row Level Security
